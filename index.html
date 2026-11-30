@@ -7,7 +7,7 @@ Requirements
 Select TWO Additional Features to Add  
 [ no ] Feature 1 - Flexbox
 [ no ] Feature 2 - Flip Card
-[ no ] Feature 3 - Animation
+[yes] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
 -->
@@ -21,11 +21,59 @@ Select TWO Additional Features to Add
   <meta charset="utf-8">
   <style>
 
+img {
+  display: block;
+  margin: auto;
+  width: 50%;
+}
+
+h1 {  color: transparent;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMu9YvZB89MVRF0GfrFh8SzpCHi-zAUpMQHsTMI9O1RQ&s=10);
+  background-clip: text;
+  background-color: rgb(114, 52, 228); /* fallback text color if image fails to load */
+font-size:120px;
+font-family: 'Times New Roman', Times, serif;
+ text-align: center;
+}
+
+  @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+
+     }
+        .pulse {
+            width: 90%;
+            height: 90%;
+            background-color: #ffffff;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+            padding:10px
+        }
+
+ body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center; }
+            
+
   </style>
 </head>
 <body>
+<h1>Cookie Party</h1>
+<div class="pulse"> 
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv5Yj9aU3tAhfqlVF4UIX70lzRPr0sWERis1MsQjnxKw&s=10" alt="letter" width="250">
+</div>
 
- 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xcPVQIspM9M?si=tdS6NMTdvCKqhN61" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 </body>
 </html>

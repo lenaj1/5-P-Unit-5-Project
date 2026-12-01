@@ -1,6 +1,6 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
+[yes] <div> and <span>
 [  ] border:, margin:, and padding: 
 [  ] Three Images
 
@@ -36,6 +36,8 @@ font-family: 'Times New Roman', Times, serif;
  text-align: center;
 }
 
+
+
   @keyframes pulse {
             0% {
                 transform: scale(1);
@@ -52,9 +54,9 @@ font-family: 'Times New Roman', Times, serif;
             width: 90%;
             height: 90%;
             background-color: #ffffff;
-            border-radius: 50%;
+            border-radius: 10%;
             animation: pulse 2s infinite;
-            padding:10px
+            padding:0px
         }
 
  body {
@@ -62,18 +64,41 @@ font-family: 'Times New Roman', Times, serif;
             flex-direction: column;
             justify-content: center;
             align-items: center; }
+
+  #haha {
+    font-style: italic;
+    color: hotpink;
+    font-size: 50px;
+  }
+
+  .heart {
+    font-size: 40px;
+    color: darksalmon;
+  }
+
+  .woah {
+    border: 10px solid pink;
+    margin: 10px;
+  }
             
 
   </style>
 </head>
 <body>
-<h1>Cookie Party</h1>
+<h1>Cookie Party!!!</h1>
 <div class="pulse"> 
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv5Yj9aU3tAhfqlVF4UIX70lzRPr0sWERis1MsQjnxKw&s=10" alt="letter" width="250">
 </div>
+<br>
 
+<div class="woah"><iframe width="560" height="315" src="https://www.youtube.com/embed/xcPVQIspM9M?si=tdS6NMTdvCKqhN61" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<br>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xcPVQIspM9M?si=tdS6NMTdvCKqhN61" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div class="heart">
+<p>What will we do? <span id="haha">We make cookies.</span> We decorate cookies and we eat them. Yayy!!</p>
+
+</div>
 
 </body>
 </html>
